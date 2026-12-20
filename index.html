@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>OOTLE STREET: NIGHTS EDITION v2.0 Demo — 5-Track World Tour (Powered by Tari)</title>
+  <title>OOTLE STREET: NIGHTS EDITION v2.0.1 Demo — 5-Track World Tour (Powered by Tari)</title>
   <meta name="description" content="Free browser-based top-down street racing demo featuring 5 iconic world circuits (Miami, Hakone, Wangan, Riviera, Helsinki), ghost time trials, tuning, and upcoming Tari Ootle L2 integration." />
-  <meta property="og:title" content="OOTLE STREET: NIGHTS EDITION v2.0 Demo" />
+  <meta property="og:title" content="OOTLE STREET: NIGHTS EDITION v2.0.1 Demo" />
   <meta property="og:description" content="5-Track World Tour street racing in your browser — Miami, Hakone, Wangan, Riviera & Helsinki. No wallet required. Powered by Tari." />
   <meta property="og:type" content="website" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -229,7 +229,7 @@
               CW
             </button>
           </div>
-          <button id="btnHudTrackBadge" class="text-[10px] text-cyan-300 hover:text-white font-semibold cursor-pointer transition text-left" title="Switch Circuit (5-Track World Tour)">01 Miami Nights • v2.0 Demo ▾</button>
+          <button id="btnHudTrackBadge" class="text-[10px] text-cyan-300 hover:text-white font-semibold cursor-pointer transition text-left" title="Switch Circuit (5-Track World Tour)">01 Miami Nights • v2.0.1 Demo ▾</button>
         </div>
       </div>
 
@@ -678,8 +678,8 @@
           <div class="bg-slate-900/90 rounded-2xl p-3 border border-slate-800">
             <label class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-1.5">v2.0 Escrow Payout (5% Fee + Pull Claim)</label>
             <select id="selectPayoutModel" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-pink-300 focus:outline-none">
-              <option value="0">75% / 25% Top-2 Split (after 5% Fee)</option>
-              <option value="1" selected>100% Winner-Takes-All (after 5% Fee)</option>
+              <option value="0" selected>75% / 25% Top-2 Split (after 5% Fee)</option>
+              <option value="1">100% Winner-Takes-All (after 5% Fee)</option>
             </select>
           </div>
 
@@ -903,11 +903,11 @@
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div class="bg-slate-900/90 p-3.5 rounded-2xl border border-slate-800">
-            <div class="text-[10px] uppercase font-bold text-slate-400">Connected Ootle Address</div>
+            <div class="text-[10px] uppercase font-bold text-slate-400">Local Demo Address (Simulated)</div>
             <div class="mono text-xs font-bold text-cyan-300 truncate mt-1 selectable-text" id="ledgerWalletAddr">ootle1q9x7...street88</div>
           </div>
           <div class="bg-slate-900/90 p-3.5 rounded-2xl border border-slate-800">
-            <div class="text-[10px] uppercase font-bold text-slate-400">Platform Treasury Collected</div>
+            <div class="text-[10px] uppercase font-bold text-slate-400">Simulated Treasury (Demo)</div>
             <div class="mono text-sm font-extrabold text-pink-400 mt-1"><span id="ledgerTreasuryTotal">0.00</span> TARI</div>
           </div>
           <div class="bg-slate-900/90 p-3.5 rounded-2xl border border-slate-800">
@@ -919,7 +919,7 @@
         <!-- Action Buttons -->
         <div class="flex flex-wrap items-center gap-2.5 bg-slate-900/70 p-3.5 rounded-2xl border border-slate-800">
           <button id="btnLedgerFaucet" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs cursor-pointer transition">
-            💧 Testnet Faucet (+50 TARI)
+            💧 Demo Faucet (+50 DEMO TARI)
           </button>
           <button id="btnSyncFromLedger" class="px-4 py-2 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-black text-xs cursor-pointer transition">
             ⛓ Reconstruct State from L2 Log
@@ -1534,7 +1534,7 @@ const STARTER_CARS = [
   { id: 101, name: "Mercedes-Benz 190E (W201)", category: "STARTER", drive: "RWD", price: 0, dealerPrice: 45, bodyType: "sedan", stockColor: "#cbd5e1", topSpeed: 146, accel: 72, grip: 78, drift: 76, traitId: "curb_immune", trait: "DTM Heritage: Zero curb speed penalty" },
   { id: 102, name: "Volvo 240 Turbo", category: "STARTER", drive: "RWD", price: 0, dealerPrice: 40, bodyType: "wagon", stockColor: "#94a3b8", topSpeed: 142, accel: 70, grip: 75, drift: 74, traitId: "grass_tank", trait: "Swedish Brick: 35% less off-road slowdown" },
   { id: 103, name: "Volkswagen Beetle", category: "STARTER", drive: "RWD", price: 0, dealerPrice: 35, bodyType: "compact", stockColor: "#fde047", topSpeed: 136, accel: 74, grip: 77, drift: 75, traitId: "cheap_tune", trait: "Backyard Tuner: 20% cheaper tuning parts" },
-  { id: 104, name: "Saab 900 Turbo", category: "STARTER", drive: "FWD", price: 0, dealerPrice: 45, bodyType: "hatch", stockColor: "#1e293b", topSpeed: 148, accel: 75, grip: 76, drift: 66, traitId: "fast_nitro", trait: "Swedish Boost: +18% faster nitro recharge" },
+  { id: 104, name: "Saab 900 Turbo", category: "STARTER", drive: "FWD", price: 0, dealerPrice: 45, bodyType: "hatch", stockColor: "#1e293b", topSpeed: 148, accel: 75, grip: 76, drift: 66, traitId: "fast_nitro", trait: "Swedish Boost: +18% Nitro Bottle Capacity" },
   { id: 105, name: "Toyota Corolla AE92", category: "STARTER", drive: "FWD", price: 0, dealerPrice: 38, bodyType: "sedan", stockColor: "#f8fafc", topSpeed: 140, accel: 73, grip: 80, drift: 65, traitId: "clean_grip", trait: "Bulletproof Daily: High corner stability" },
   { id: 106, name: "Ford Escort RS", category: "STARTER", drive: "RWD", price: 0, dealerPrice: 44, bodyType: "hatch", stockColor: "#38bdf8", topSpeed: 144, accel: 76, grip: 76, drift: 84, traitId: "drift_king", trait: "Rally Bred: Instant handbrake drift angle" },
   { id: 107, name: "Chevrolet Caprice Classic", category: "STARTER", drive: "RWD", price: 0, dealerPrice: 42, bodyType: "muscle", stockColor: "#1d4ed8", topSpeed: 154, accel: 71, grip: 70, drift: 78, traitId: "bridge_speed", trait: "Biscayne Cruiser: +6 MPH top speed on straights" },
@@ -1715,7 +1715,7 @@ function createGarageEntry(carId) {
     unlockedRimStyles: ["steelies"],
     unlockedRimColors: ["silver"],
     unlockedNeons: ["none", "cyan"],
-    tune: { engine: 0, tires: 0, suspension: 0 },
+    tune: { engine: 0, tires: 0, suspension: 0, nitro: 0 },
     bestLap: null,
     bestLaps: {},
     wins: 0
@@ -1784,11 +1784,12 @@ function loadState() {
 
       let garageWinSum = 0;
       Object.values(gameState.garage || {}).forEach(entry => {
-        if (!entry.tune) entry.tune = { engine: 0, tires: 0, suspension: 0 };
+        if (!entry.tune) entry.tune = { engine: 0, tires: 0, suspension: 0, nitro: 0 };
         if (entry.tune.susp !== undefined && entry.tune.suspension === undefined) {
           entry.tune.suspension = entry.tune.susp;
         }
         if (entry.tune.suspension === undefined) entry.tune.suspension = 0;
+        if (entry.tune.nitro === undefined) entry.tune.nitro = 0;
         if (!entry.bestLaps) entry.bestLaps = {};
         if (entry.bestLap && !entry.bestLaps["miami-bay-loop"]) {
           entry.bestLaps["miami-bay-loop"] = entry.bestLap;
@@ -1848,7 +1849,7 @@ async function updateCommitmentHash() {
     rimColorId: entry.rimColorId,
     neonId: entry.neonId,
     stake: stakeEl ? Number(stakeEl.value) : 10,
-    payoutMode: modelEl ? Number(modelEl.value) : 1,
+    payoutMode: modelEl ? Number(modelEl.value) : 0,
     timeoutEpochs: timeoutEl ? Number(timeoutEl.value) : 5,
     direction: dirEl ? dirEl.value : gameState.direction,
     laps: lapsEl ? Number(lapsEl.value) : 2
@@ -1892,7 +1893,7 @@ function recordLedgerTx(type, title, amount, treasuryDelta = 0, payload = {}) {
 
 function faucetMintTari() {
   gameState.balance = Number((gameState.balance + 50).toFixed(2));
-  recordLedgerTx("FAUCET_MINT", "Ootle Testnet Faucet Claim (+50.00 TARI)", 50.0, 0, { amount: 50 });
+  recordLedgerTx("FAUCET_MINT", "Demo Faucet Claim (+50.00 DEMO TARI)", 50.0, 0, { amount: 50 });
   sfx.playBeep(820, 0.16);
   showToast("💧 +50.00 TARI minted to your Ootle Wallet!", "emerald");
   if (!document.getElementById("modalLedger").classList.contains("hidden")) {
@@ -2142,15 +2143,17 @@ function resolveCarVisuals(carId, customOverride = null) {
 function getEffectiveStats(carId) {
   const spec = getCarById(carId);
   const entry = gameState.garage[carId] || createGarageEntry(carId);
-  const t = entry.tune || { engine: 0, tires: 0, suspension: 0 };
+  const t = entry.tune || { engine: 0, tires: 0, suspension: 0, nitro: 0 };
   const eng = t.engine || 0;
   const tir = t.tires || 0;
   const susp = t.suspension !== undefined ? t.suspension : (t.susp || 0);
+  const nit = t.nitro || 0;
   const topSpeed = Math.round(spec.topSpeed + eng * 6.5 + (spec.traitId === "bridge_speed" ? 6 : 0));
-  const accel = Math.min(100, Math.round(spec.accel + eng * 3.5));
-  const grip = Math.min(100, Math.round(spec.grip + tir * 3.2 + susp * 1.5));
-  const drift = Math.min(100, Math.round(spec.drift + susp * 2.5));
-  return { topSpeed, accel, grip, drift, engineStage: eng, tireStage: tir, suspStage: susp, totalTune: eng + tir + susp };
+  const accel = Math.round(spec.accel + eng * 3.5);
+  const grip = Math.round(spec.grip + tir * 3.2 + susp * 1.5);
+  const drift = Math.round(spec.drift + susp * 2.5);
+  const nitroCap = Math.round((100 + nit * 25) * (spec.traitId === "fast_nitro" ? 1.18 : 1.0));
+  return { topSpeed, accel, grip, drift, nitroCap, engineStage: eng, tireStage: tir, suspStage: susp, nitroStage: nit, totalTune: eng + tir + susp + nit };
 }
 
 const STUDIO_BODY_PROFILES = {
@@ -2997,18 +3000,22 @@ function generateTrackTrees(baseSpline, shortcutSpline, junctionPoints, roadHalf
     const nx = -Math.sin(ang);
     const ny = Math.cos(ang);
     const side = (i % (stride * 2) === 0) ? 1 : -1;
-    const offset = roadHalfW + 38 + (i % 20);
+    const offset = roadHalfW + 46 + (i % 18);
     const px = pt.x + nx * offset * side;
     const py = pt.y + ny * offset * side;
     if (px <= 65 || px >= WORLD_W - 65 || py <= 65 || py >= WORLD_H - 65) continue;
     if (isLandFn && !isLandFn(px, py)) continue;
     let skip = false;
-    for (const jp of junctionPoints) {
-      if (Math.hypot(px - jp.x, py - jp.y) < 130) { skip = true; break; }
+    for (let j = 0; j < baseSpline.length; j += 2) {
+      if (Math.hypot(px - baseSpline[j].x, py - baseSpline[j].y) < roadHalfW + 34) { skip = true; break; }
     }
     if (skip) continue;
-    for (let j = 0; j < shortcutSpline.length; j += 3) {
-      if (Math.hypot(px - shortcutSpline[j].x, py - shortcutSpline[j].y) < shortHalfW + 28) { skip = true; break; }
+    for (const jp of junctionPoints) {
+      if (Math.hypot(px - jp.x, py - jp.y) < 135) { skip = true; break; }
+    }
+    if (skip) continue;
+    for (let j = 0; j < shortcutSpline.length; j += 2) {
+      if (Math.hypot(px - shortcutSpline[j].x, py - shortcutSpline[j].y) < shortHalfW + 36) { skip = true; break; }
     }
     if (skip) continue;
     for (const b of buildings) {
@@ -3425,6 +3432,7 @@ const TRACK_CATALOG = (() => {
     { x: 1675, y: 990,  w: 145, h: 100, color: "#d6d3d1", neon: "#f59e0b", label: "CENTRAL STATION", tall: true, height: 42, style: "station" },
     { x: 2240, y: 540,  w: 125, h: 105, color: "#cbd5e1", neon: "#a855f7", label: "KALLIO CHURCH", tall: true, height: 52, style: "nordic" },
     { x: 2260, y: 1160, w: 140, h: 120, color: "#f8fafc", neon: "#34d399", label: "HELSINKI CATHEDRAL", tall: true, height: 58, style: "cathedral" },
+    { x: 1945, y: 1320, w: 145, h: 105, color: "#fef3c7", neon: "#f59e0b", label: "HOTEL KÄMP", tall: false, height: 34, style: "nordic" },
     { x: 2760, y: 1350, w: 115, h: 105, color: "#fca5a5", neon: "#f59e0b", label: "USPENSKI CATH.", tall: true, height: 46, style: "uspenski" },
     { x: 640,  y: 1815, w: 135, h: 120, color: "#334155", neon: "#f43f5e", label: "CLARION HOTEL", tall: true, height: 68, style: "clarion" },
     { x: 1560, y: 1740, w: 140, h: 110, color: "#fde68a", neon: "#38bdf8", label: "PUNAVUORI", tall: false, height: 26, style: "nordic" },
@@ -3812,7 +3820,7 @@ const race = {
   raceId: null,
   isGhostMode: false,
   stake: 10,
-  payoutMode: 1, // 0 = 5% Fee + 75/25 Top-2, 1 = 5% Fee + 100% Winner-Takes-All
+  payoutMode: 0, // 0 = 5% Fee + 75/25 Top-2, 1 = 5% Fee + 100% Winner-Takes-All
   timeoutEpochs: 5,
   totalLaps: 2,
   startTime: 0,
@@ -3956,7 +3964,9 @@ function createRacerEntity(carId, isPlayer, slotIndex, nameOverride = null) {
     vx: 0,
     vy: 0,
     angle: heading,
-    nitro: 100,
+    nitro: stats.nitroCap || 100,
+    maxNitro: stats.nitroCap || 100,
+    kbSteer: 0,
     isNitro: false,
     isDrifting: false,
     isBraking: false,
@@ -4270,8 +4280,17 @@ function updateRacerPhysics(racer, dt) {
 
     if (kbGas || touchState.gas) throttle = 1;
     if (kbBrake || touchState.reverse) brake = 1;
-    if (kbLeft) steer -= 1;
-    if (kbRight) steer += 1;
+    const rawKbSteer = (kbRight ? 1 : 0) - (kbLeft ? 1 : 0);
+    if (rawKbSteer !== 0) {
+      const rampRate = 6.5 * dt;
+      if (Math.sign(racer.kbSteer || 0) !== rawKbSteer) racer.kbSteer = 0;
+      racer.kbSteer = Math.max(-1, Math.min(1, (racer.kbSteer || 0) + rawKbSteer * rampRate));
+    } else {
+      const returnRate = 12.0 * dt;
+      const cur = racer.kbSteer || 0;
+      racer.kbSteer = Math.abs(cur) <= returnRate ? 0 : cur - Math.sign(cur) * returnRate;
+    }
+    steer = racer.kbSteer;
     if (keys["Space"] || touchState.drift) handbrake = true;
     if (keys["ShiftLeft"] || keys["ShiftRight"] || touchState.nitro) wantNitro = true;
 
@@ -4457,14 +4476,16 @@ function updateRacerPhysics(racer, dt) {
   const avgWheelGripMult = wheelGripMultSum * 0.25;
   const avgWheelDragAdd = wheelDragAddSum * 0.25;
 
+  const maxNitro = racer.maxNitro || 100;
   if (wantNitro && racer.nitro > 2 && throttle > 0) {
     racer.isNitro = true;
-    racer.nitro = Math.max(0, racer.nitro - 28 * dt);
+    racer.nitro = Math.max(0, racer.nitro - 42 * dt);
   } else {
     racer.isNitro = false;
-    const baseRecharge = racer.isDrifting ? 15.0 : 9.0;
-    const rechargeRate = spec.traitId === "fast_nitro" ? baseRecharge * 1.18 : baseRecharge;
-    racer.nitro = Math.min(100, racer.nitro + rechargeRate * dt);
+    if (race.mode === "freeroam") {
+      const baseRecharge = racer.isDrifting ? 16.0 : 10.0;
+      racer.nitro = Math.min(maxNitro, racer.nitro + baseRecharge * dt);
+    }
   }
 
   let forwardSpeed = racer.vx * cosA + racer.vy * sinA;
@@ -4483,7 +4504,8 @@ function updateRacerPhysics(racer, dt) {
   const speedFactor = Math.min(1, Math.abs(forwardSpeed) / 140);
   const reverseSign = forwardSpeed >= -5 ? 1 : -1;
   const tireStage = racer.stats.tireStage || 0;
-  let turnRate = (2.15 + (racer.stats.grip / 100) * 1.15) * speedFactor * reverseSign;
+  const highSpeedDamp = 1 - Math.min(0.32, Math.max(0, (Math.abs(forwardSpeed) - 260) / 550) * 0.32);
+  let turnRate = (2.15 + (Math.min(118, racer.stats.grip) / 100) * 1.15) * speedFactor * reverseSign * highSpeedDamp;
 
   if (handbrake && Math.abs(forwardSpeed) > 120) {
     racer.isDrifting = true;
@@ -8584,7 +8606,7 @@ function updateHudReadouts() {
 
   const activeTrack = getActiveTrack();
   const trackBadge = document.getElementById("btnHudTrackBadge");
-  if (trackBadge) trackBadge.textContent = `${activeTrack.num} ${activeTrack.shortName} • v2.0 Demo ▾`;
+  if (trackBadge) trackBadge.textContent = `${activeTrack.num} ${activeTrack.shortName} • v2.0.1 Demo ▾`;
   const mmShort = document.getElementById("minimapShortcutLegend");
   if (mmShort) mmShort.style.display = (activeTrack.shortcutSpline && activeTrack.shortcutSpline.length > 0) ? "" : "none";
   const mmExtra = document.getElementById("minimapExtraLegend");
@@ -9082,7 +9104,8 @@ function renderTuningModal() {
   const modules = [
     { key: "engine", title: "Twin-Scroll Turbo & ECU Mapping", desc: "+6.5 MPH Top Speed, +3.5 Accel & hood vents at Stg 3+" },
     { key: "tires", title: "Semi-Slick Street Compound Tires", desc: "+3.2 Cornering Grip, tighter stability & wet-rain traction" },
-    { key: "suspension", title: "Coilover Suspension & Sway Bars", desc: "+1.5 Grip, +2.5 Drift Control & lowered aero stance" }
+    { key: "suspension", title: "Coilover Suspension & Sway Bars", desc: "+1.5 Grip, +2.5 Drift Control & lowered aero stance" },
+    { key: "nitro", title: "Nitrous Oxide Bottle System", desc: "+25% Bottle Capacity per stage (Free refill every race)" }
   ];
 
   const container = document.getElementById("tuneModulesContainer");
@@ -9835,8 +9858,9 @@ function gameLoop(now) {
     const speedPx = Math.hypot(race.player.vx, race.player.vy);
     const mph = Math.round(speedPx / 3.15);
     document.getElementById("hudSpeed").textContent = mph;
-    document.getElementById("hudNitroPct").textContent = `${Math.round(race.player.nitro)}%`;
-    document.getElementById("hudNitroBar").style.width = `${race.player.nitro}%`;
+    const nitroPct = Math.round((race.player.nitro / (race.player.maxNitro || 100)) * 100);
+    document.getElementById("hudNitroPct").textContent = `${nitroPct}%`;
+    document.getElementById("hudNitroBar").style.width = `${nitroPct}%`;
 
     const eng = sfx.updateEngine(
       mph,
